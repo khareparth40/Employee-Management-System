@@ -42,5 +42,5 @@ This project demonstrates clean REST API design, modern Spring Security configur
 
 ---
 
-## 📁 Project Structure
+
 
